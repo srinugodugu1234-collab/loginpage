@@ -1682,7 +1682,7 @@ export default function App() {
       {/* ─── HERO ─── */}
       <section style={{minHeight:"100vh",position:"relative",overflow:"hidden",display:"flex",alignItems:"center",padding:"100px 32px 60px"}}>
         <div style={{position:"absolute",inset:0}}>
-          <img className="hero-img" src="https://images.unsplash.com/photo-1627556704302-624286467c65?w=1600&q=80" alt="Graduates" style={{width:"100%",height:"100%",objectFit:"cover",objectPosition:"center 30%"}}/>
+          <img className="hero-img" src="https://www.shutterstock.com/image-photo/indian-students-class-room-hyderabad-260nw-2690093841.jpg" alt="Graduates" style={{width:"100%",height:"100%",objectFit:"cover",objectPosition:"center 30%"}}/>
           <div style={{position:"absolute",inset:0,background:"linear-gradient(135deg,rgba(159, 160, 154, 0.9) 100%)"}}/>
           <div style={{position:"absolute",inset:0,backgroundImage:"radial-gradient(rgba(255,255,255,0.08) 1px,transparent 1px)",backgroundSize:"28px 28px"}}/>
         </div>
@@ -1764,7 +1764,7 @@ export default function App() {
           <div className="about-grid" style={{display:"flex",gap:70,alignItems:"center"}}>
             <div style={{flex:"0 0 44%",position:"relative"}}>
               <div style={{borderRadius:18,overflow:"hidden",boxShadow:"0 30px 60px rgba(232,101,10,0.12)"}}>
-                <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?w=600&q=80" alt="Graduate Students" style={{width:"100%",height:380,objectFit:"cover",display:"block"}}/>
+                <img src="https://media.istockphoto.com/id/1461630476/photo/group-of-students-filling-admission-application-form-or-preparing-for-exams-on-college-campus.jpg?s=612x612&w=0&k=20&c=qfInNvlYZUkUkUWQeIctp4q48DZHm2ElAhZt6dCyaiA=" alt="Graduate Students" style={{width:"100%",height:380,objectFit:"cover",display:"block"}}/>
                 <div style={{position:"absolute",inset:0,background:"linear-gradient(to top,rgba(232,101,10,0.6) 0%,transparent 55%)"}}/>
                 <div style={{position:"absolute",bottom:24,left:24,display:"flex",gap:12}}>
                   {[{n:"2015",l:"Founded"},{n:"10K+",l:"Graduates"}].map(b=>(
